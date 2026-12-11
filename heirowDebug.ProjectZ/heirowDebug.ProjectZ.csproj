@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0-windows</TargetFramework>
+    <TargetFrameworks>net10.0-windows;net11.0-windows</TargetFrameworks>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
@@ -21,9 +21,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <PackageReference Include="ProjectZ" Version="$(ProjectZVersion)" />
-    <PackageReference Include="Lib.Harmony" Version="2.4.3" />
-    <None Include="README.md" Pack="true" PackagePath="/" />
-    <None Include="../Assets/project-z-framework.png" Pack="true" PackagePath="/" />
+    <PackageReference Include="Lib.Harmony" Version="2.4.3" Condition="'$(TargetFramework)' == 'net10.0-windows'" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.10" Condition="'$(TargetFramework)' == 'net11.0-windows'" />
+    <None Include="README.md" Pack="true" PackagePath="README.md" />
+    <None Include="../Assets/project-z-framework.png" Pack="true" PackagePath="project-z-framework.png" />
     <EmbeddedResource Include="../Assets/project-z-framework.ico" LogicalName="heirowDebug.ProjectZ.ico" />
     <EmbeddedResource Include="../DebugWindow.xaml" LogicalName="Inspector.Wpf.xaml" />
   </ItemGroup>

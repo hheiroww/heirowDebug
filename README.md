@@ -10,6 +10,10 @@ heirowDebug provides live object inspection, editing and typed timelines for WPF
 
 [Support heirowDebug](SPONSORING.md) · Optional GitHub sponsorship, with monthly tiers from $1 to $100.
 
+## Library packages on .NET 11
+
+Version 2026.12.10.1-preview.1 adds .NET 11 Windows libraries alongside the .NET 10 libraries. The Project-Z library uses the Harmony 3 release candidate on .NET 11 for property hooks. The existing standalone Windows installers still use .NET 10.
+
 ## Current packages and Project-Z tools
 
 ```powershell
@@ -82,7 +86,7 @@ Extract an entire portable ZIP before running its EXE. The native Shield launche
 
 For developers: download [heirowDebug.WPF.dll](https://github.com/hheiroww/heirowDebug/releases/download/v2026.10.17.1/heirowDebug.WPF.dll), [heirowDebug.Injector.Hook.dll](https://github.com/hheiroww/heirowDebug/releases/download/v2026.10.17.1/heirowDebug.Injector.Hook.dll), or the [NuGet package](https://github.com/hheiroww/heirowDebug/releases/download/v2026.10.17.1/heirowDebug.WPF.2026.10.17.1.nupkg). The raw DLLs require a .NET 10 WPF host and their dependencies; using the package restores the WPF library dependencies automatically. The hook also needs the debugger DLL and the supporting DLLs from the debugger ZIP. `SHA256SUMS.txt` accompanies every release asset.
 
-To build all projects, install the .NET 10 SDK and Visual Studio 2026 with the **.NET desktop development** and **Desktop development with C++** workloads (the latter is required by the native heirowDotNetShield launcher), then run:
+To build all projects, install the .NET 10 and .NET 11 SDKs and Visual Studio 2026 with the **.NET desktop development** and **Desktop development with C++** workloads (the latter is required by the native heirowDotNetShield launcher), then run:
 
 ```powershell
 dotnet build .\heirowDebug.WPF.sln -c Release

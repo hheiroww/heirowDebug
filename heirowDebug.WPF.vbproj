@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0-windows</TargetFramework>
+    <TargetFrameworks>net10.0-windows;net11.0-windows</TargetFrameworks>
     <RootNamespace>heirowDebug.WPF</RootNamespace>
     <UseWPF>true</UseWPF>
     <ImportedNamespaces>System.Drawing=False,Microsoft.VisualBasic=True,System=True,System.Collections=True,System.Collections.Generic=True,System.Diagnostics=True,System.Linq=True,System.Xml.Linq=True,System.Threading.Tasks=True,heirowDebug=True</ImportedNamespaces>
@@ -13,7 +13,7 @@
     <Company>heirow</Company>
     <Description>Live visual debugging for WPF applications with heirowDebug.</Description>
     <PackageProjectUrl>https://socketjack.com/</PackageProjectUrl>
-    <PackageReleaseNotes>heirowDebug 2026 on .NET 10: live WPF object inspection, startup-hook injection, bounded sampling, type-aware timelines, and branded self-contained Windows installers.</PackageReleaseNotes>
+    <PackageReleaseNotes>Live WPF object inspection, bounded sampling, and type-aware timelines for Windows on .NET 10 and .NET 11.</PackageReleaseNotes>
     <PackageIcon>heirowDebug-logo.png</PackageIcon>
     <PackageTags>Debug; Debugging; Visual; Graphing; Graph; Variables; Variable; Runtime; Realtime; Live</PackageTags>
     <Copyright>Copyright © heirow 2026</Copyright>
@@ -48,7 +48,7 @@
 
   <ItemGroup>
     <PackageReference Include="MahApps.Metro" Version="2.4.11" />
-    <PackageReference Include="SocketJack.WPF" Version="2026.11.16" />
+    <PackageReference Include="SocketJack.WPF" Version="2026.12.10" />
   </ItemGroup>
 	
   <ItemGroup>
@@ -72,10 +72,11 @@
   </ItemGroup>
 	
   <ItemGroup>
-    <None Update="Assets\heirowDebug-logo.png" Pack="True" PackagePath="heirowDebug-logo.png" />
-    <None Update="README.md">
+    <None Remove="Assets\heirowDebug-logo.png;README.md" />
+    <None Include="Assets\heirowDebug-logo.png" Pack="True" PackagePath="heirowDebug-logo.png" />
+    <None Include="README.md">
       <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
+      <PackagePath>README.md</PackagePath>
     </None>
   </ItemGroup>
 
