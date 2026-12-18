@@ -5,7 +5,7 @@
 Native Project-Z live debugging for .NET 10 and .NET 11 Windows applications. This package
 is maintained beside `heirowDebug.WPF` in the same repository. The inspector,
 launcher/injector and protection tool use Project-Z scenes and native controls.
-The .NET 11 preview uses Harmony 3 for property hooks. The package depends on `ProjectZ 2026.12.10.1`.
+The .NET 11 preview uses Harmony 3 for property hooks. The package depends on `ProjectZ 2026.12.17.1`.
 
 ![Native Project-Z debugger: live timelines, spatial traces and boolean states](https://raw.githubusercontent.com/hheiroww/heirowDebug/main/Assets/heirowDebug-ProjectZ-demo.gif?v=2026.10.23.5)
 

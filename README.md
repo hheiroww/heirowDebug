@@ -12,7 +12,7 @@ heirowDebug provides live object inspection, editing and typed timelines for WPF
 
 ## Library packages on .NET 11
 
-Version 2026.12.10.1-preview.1 adds .NET 11 Windows libraries alongside the .NET 10 libraries. The Project-Z library uses the Harmony 3 release candidate on .NET 11 for property hooks. The existing standalone Windows installers still use .NET 10.
+Version 2026.12.17.1-preview.1 uses Project-Z 2026.12.17.1 for both .NET 10 and .NET 11 Windows. The Project-Z library uses the Harmony 3 release candidate on .NET 11 for property hooks. The existing standalone Windows installers still use .NET 10.
 
 ## Current packages and Project-Z tools
 
